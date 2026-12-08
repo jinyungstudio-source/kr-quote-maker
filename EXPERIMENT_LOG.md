@@ -21,17 +21,51 @@
 | `LICENSE` | MIT |
 | `marketing/posts.md` | 국문/영문 커뮤니티·블로그 홍보 문구 |
 | `marketing/kmong_listing.md` | 크몽·숨고·위시켓 서비스 등록 초안 (패키지/가격/FAQ) |
+| `docs/freelancer-3-3-percent-tax.html` | SEO 가이드: 3.3% 계산법 + 실수령액/역산표 |
+| `docs/quote-vs-statement-vs-invoice.html` | SEO 가이드: 견적서·거래명세서·청구서 차이/체크리스트 |
+| `docs/robots.txt`, `docs/sitemap.xml` | 검색엔진 수집용 |
+| `.github/ISSUE_TEMPLATE/inquiry.yml` | 외주 문의 양식 (사이트·README CTA가 여기로 연결) |
 
 검증: 1,500,000원 + 100,000원×3 (부가세 별도) → "일금 일백구십팔만원정 (₩1,980,000)" ✓ / 계약 1,000,000 → 실수령 967,000 ✓ / 실수령 1,000,000 역산 → 1,034,120 ✓
 
-## 3. 배포 주소
-(아래 섹션에서 갱신)
+## 3. 배포 주소 (모두 200 응답 확인)
+- 웹툴: https://jinyungstudio-source.github.io/kr-quote-maker/ (계산기: `#calc`)
+- 가이드: https://jinyungstudio-source.github.io/kr-quote-maker/freelancer-3-3-percent-tax.html
+- 가이드: https://jinyungstudio-source.github.io/kr-quote-maker/quote-vs-statement-vs-invoice.html
+- 저장소: https://github.com/jinyungstudio-source/kr-quote-maker (토픽 9개, 홈페이지 링크 설정)
+- 릴리스(오프라인 HTML): https://github.com/jinyungstudio-source/kr-quote-maker/releases/tag/v1.0.0
+- 외주 문의 양식: https://github.com/jinyungstudio-source/kr-quote-maker/issues/new?template=inquiry.yml
 
-## 4. 실행한 마케팅 내역
-(아래 섹션에서 갱신)
+## 4. 실행한 마케팅 내역 (2026-12-08)
+| 채널 | 실행 내용 | 결과 |
+|---|---|---|
+| GitHub 저장소 | 공개 저장소, SEO README, 토픽, 설명, 홈페이지 | 완료 |
+| GitHub Pages | 본체 + 롱테일 SEO 가이드 2편 + sitemap/robots | 완료 |
+| GitHub Release | v1.0.0 오프라인 단일 HTML 배포 | 완료 |
+| GitHub 프로필 | `jinyungstudio-source/jinyungstudio-source` 프로필 README 생성 (도구 + 외주 서비스 소개 + 문의 링크) | 완료 |
+| GitHub Gist | 3.3% 계산법·역산표 공개 Gist: https://gist.github.com/jinyungstudio-source/ead034a368da302ba8809fec5b508938 | 완료 |
+| velog / GeekNews / 디스콰이엇 / OKKY | 내장 브라우저 로그인 상태 확인 → **모두 미로그인**이라 게시 안 함 (계정 연결은 사람 영역) | 미실행: 아래 복붙 문구 사용 |
+| 타인 저장소 PR, 댓글, DM | 스팸 방지 원칙에 따라 **하지 않음** | — |
 
-## 5. 사용자가 직접 할 일 (결제·계정 연결)
-(아래 섹션에서 갱신)
+**미실행 채널용 복붙 문구:** `marketing/posts.md` (국문 커뮤니티 / GeekNews / 영문 Show HN·Reddit / 블로그 SEO 제목) · `marketing/kmong_listing.md` (크몽·숨고·위시켓)
+
+## 5. 사용자가 직접 할 일 (5~20분)
+1. **[필수] Google Search Console 등록 (무료)**: https://search.google.com/search-console → URL 접두어 `https://jinyungstudio-source.github.io/kr-quote-maker/` → HTML 태그 인증값을 알려주시면 `docs/index.html`에 넣어 드립니다 → 사이트맵 `sitemap.xml` 제출. **네이버 서치어드바이저**(https://searchadvisor.naver.com)도 같은 방식. 국내 검색 유입은 이 단계가 핵심입니다.
+2. **크몽 / 숨고 판매자 등록**: `marketing/kmong_listing.md` 그대로 붙여넣기. 정산 계좌·본인인증은 직접 진행해 주세요.
+3. **후원 링크 (선택)**: Buy Me a Coffee 또는 토스 후원 링크를 만든 뒤 `docs/index.html`의 `SUPPORT_URL=''`에 넣으면 후원 버튼이 나타납니다. 크몽 서비스 URL은 `CONTACT_URL`에 넣으면 문의 버튼이 그쪽으로 연결됩니다.
+4. **커뮤니티 게시 (각 1회)**: velog·GeekNews(Show GN)·디스콰이엇·OKKY에 로그인하고 `marketing/posts.md` 문구로 게시하세요. 로그인해 두시면 다음 세션에서 제가 게시할 수도 있습니다.
+5. **프로필 핀 고정**: GitHub 프로필 → Customize your pins → `kr-quote-maker` (API로는 불가)
+6. **알림 확인**: 저장소 Watch 상태로 두면 외주 문의 이슈가 메일로 옵니다.
 
 ## 6. 다음 액션
-(아래 섹션에서 갱신)
+- 1주 후 지표 확인: 저장소 Insights → Traffic (방문/유입 경로), Star 수, 문의 이슈 수
+- SEO 가이드 확장: "거래명세서 양식", "청구서 양식", "부가세 계산" 롱테일 페이지 추가
+- 반응이 있으면 유료 확장: 회사 로고·직인 이미지 삽입, 여러 문서 저장/불러오기, 엑셀(xlsx) 내보내기 → "Pro 템플릿 팩"으로 크몽/Gumroad 판매
+- 외주 문의가 오면 `marketing/posts.md`의 외주 제안 문구로 회신하고, 견적은 이 도구로 작성
+
+## 7. 오늘 남긴 질문 (내일 확인)
+- 외주 범위에 Android 앱 개발을 계속 넣을지, 가격(5만/15만/30만)이 적정한지
+- 연락 채널을 GitHub Issues 외에 이메일/오픈카톡으로도 열지 (공개되는 정보라 직접 결정 필요)
+
+## 참고: 로컬 환경 변경
+- winget으로 Git 2.56.1과 GitHub CLI 2.106.1 설치, `gh auth login`(jinyungstudio-source) 및 `gh auth setup-git` 완료
