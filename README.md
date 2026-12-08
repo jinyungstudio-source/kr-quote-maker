@@ -32,7 +32,7 @@
 - 데이터 수집·정리 스크립트, 간단한 업무 자동화
 - Android 앱 소규모 기능 개발·버그 수정
 
-👉 [Issues에 `[외주문의]`로 남겨주세요](https://github.com/jinyungstudio-source/kr-quote-maker/issues/new?title=%5B%EC%99%B8%EC%A3%BC%EB%AC%B8%EC%9D%98%5D) — 영업일 기준 1일 내 답변
+👉 [Issues에 `[외주문의]`로 남겨주세요](https://github.com/jinyungstudio-source/kr-quote-maker/issues/new?template=inquiry.yml) — 영업일 기준 1일 내 답변
 
 ## 로컬에서 쓰기
 `docs/index.html` 파일 하나만 내려받아 더블클릭하면 됩니다. 빌드·의존성 없음.
