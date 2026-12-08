@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jinyungstudio-source.github.io/kr-quote-maker/sitemap.xml
